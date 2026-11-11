@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:islami_c21_online/core/theme/app_colors.dart';
+import 'package:islami_c21_online/ui/home/tabs/hadeth_tab.dart';
+import 'package:islami_c21_online/ui/home/tabs/quran_tab.dart';
 import 'package:islami_c21_online/ui/home/widgets/base_tab.dart';
 
 class HomeScreen extends StatefulWidget {
@@ -13,11 +15,11 @@ class _HomeScreenState extends State<HomeScreen> {
   List<Widget> tabs = [
     BaseTab(
       image: "assets/images/quran_bg.png",
-      child: Placeholder(),
+      child: QuranTab(),
     ),
     BaseTab(
       image: "assets/images/hadeth_bg.png",
-      child: Placeholder(),
+      child: HadethTab(),
     ),
     BaseTab(
       image: "assets/images/ssebha_bg.png",
